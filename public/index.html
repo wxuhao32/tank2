@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8"/>
+<title>Tank Battle Online</title>
+<style>
+body{margin:0;background:#0b1220;color:#e5e7eb;font-family:sans-serif}
+.menu{display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;height:100vh}
+button{padding:12px 20px;font-size:16px;border-radius:8px;border:none;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="menu">
+  <h1>坦克大战 Online</h1>
+  <button onclick="start('pve')">联机 PvE（多人打 AI）</button>
+  <button onclick="start('pvp')">联机 PvP（4人对抗）</button>
+</div>
+<script>
+function start(mode){
+  location.href = 'game.html?mode=' + mode;
+}
+</script>
+</body>
+</html>
